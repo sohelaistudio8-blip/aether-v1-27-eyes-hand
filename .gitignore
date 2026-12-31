@@ -1,0 +1,17 @@
+build/
+.gradle/
+.kotlin/
+local.properties
+*.iml
+.idea/
+keystore.properties
+*.jks
+*.keystore
+
+# AETHER backend (Cloudflare Worker)
+aether-backend/node_modules/
+aether-backend/.wrangler/
+aether-backend/.dev.vars
+aether-backend/.env
+aether-backend/.env.*
+!aether-backend/.env.example

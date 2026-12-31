@@ -1,0 +1,10 @@
+# models are downloaded by scripts/download_models.py (never committed)
+models/
+# runtime data: cache, jobs, workspaces, sqlite DB
+data/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env

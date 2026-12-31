@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-29T19:33:12+0000",
+  "host": {
+    "cpu_count": 4,
+    "gpu": null,
+    "ram_mb_total": 8192
+  },
+  "server": {
+    "start_to_health_s": 1.32,
+    "rss_mb": 1048.9,
+    "peak_rss_mb": 1048.9,
+    "cpu_ticks": 1686
+  },
+  "models": {
+    "indic_bn": {
+      "disk_mb": 96.4,
+      "present": true
+    },
+    "piper_bn": {
+      "disk_mb": 73.2,
+      "present": true
+    },
+    "kokoro_en": {
+      "disk_mb": 337.4,
+      "present": true
+    },
+    "piper_en": {
+      "disk_mb": 60.3,
+      "present": true
+    }
+  },
+  "calls": [
+    {
+      "name": "bn_indic_female",
+      "engine": "indic_bn",
+      "voice": "female",
+      "language": "bn",
+      "cache": "miss",
+      "ttfa_ms": 308,
+      "http_total_ms": 312,
+      "wav_bytes": 269900,
+      "sample_rate": 24000,
+      "audio_s": 5.622,
+      "pcm_bytes": 269856,
+      "rtf_from_ttfa": 18.25,
+      "server_cpu_s": 0.67,
+      "rss_mb": 305.2,
+      "peak_rss_mb": 305.2
+    },
+    {
+      "name": "bn_indic_female_cache_hit",
+      "engine": "indic_bn",
+      "voice": "female",
+      "language": "bn",
+      "cache": "hit",
+      "ttfa_ms": null,
+      "http_total_ms": 4,
+      "wav_bytes": 269900,
+      "sample_rate": 24000,
+      "audio_s": 5.622,
+      "pcm_bytes": 269856,
+      "rtf_from_ttfa": null,
+      "server_cpu_s": 0.01,
+      "rss_mb": 305.2,
+      "peak_rss_mb": 305.2
+    },
+    {
+      "name": "bn_indic_male",
+      "engine": "indic_bn",
+      "voice": "male",
+      "language": "bn",
+      "cache": "miss",
+      "ttfa_ms": 146,
+      "http_total_ms": 149,
+      "wav_bytes": 137292,
+      "sample_rate": 24000,
+      "audio_s": 2.859,
+      "pcm_bytes": 137248,
+      "rtf_from_ttfa": 19.58,
+      "server_cpu_s": 0.42,
+      "rss_mb": 305.2,
+      "peak_rss_mb": 305.2
+    },
+    {
+      "name": "bn_piper_fallback",
+      "engine": "piper_bn",
+      "voice": "default",
+      "language": "bn",
+      "cache": "miss",
+      "ttfa_ms": 833,
+      "http_total_ms": 837,
+      "wav_bytes": 231980,
+      "sample_rate": 22050,
+      "audio_s": 5.259,
+      "pcm_bytes": 231936,
+      "rtf_from_ttfa": 6.31,
+      "server_cpu_s": 1.1,
+      "rss_mb": 455.2,
+      "peak_rss_mb": 455.2
+    },
+    {
+      "name": "en_kokoro_cold_load",
+      "engine": "kokoro_en",
+      "voice": "af_heart",
+      "language": "en",
+      "cache": "miss",
+      "ttfa_ms": 3082,
+      "http_total_ms": 3086,
+      "wav_bytes": 191532,
+      "sample_rate": 24000,
+      "audio_s": 3.989,
+      "pcm_bytes": 191488,
+      "rtf_from_ttfa": 1.29,
+      "server_cpu_s": 4.91,
+      "rss_mb": 915.8,
+      "peak_rss_mb": 915.8
+    },
+    {
+      "name": "en_kokoro_warm",
+      "engine": "kokoro_en",
+      "voice": "af_heart",
+      "language": "en",
+      "cache": "miss",
+      "ttfa_ms": 1641,
+      "http_total_ms": 1644,
+      "wav_bytes": 160812,
+      "sample_rate": 24000,
+      "audio_s": 3.349,
+      "pcm_bytes": 160768,
+      "rtf_from_ttfa": 2.04,
+      "server_cpu_s": 3.2,
+      "rss_mb": 923.8,
+      "peak_rss_mb": 923.8
+    },
+    {
+      "name": "en_kokoro_cache_hit",
+      "engine": "kokoro_en",
+      "voice": "af_heart",
+      "language": "en",
+      "cache": "hit",
+      "ttfa_ms": null,
+      "http_total_ms": 6,
+      "wav_bytes": 191532,
+      "sample_rate": 24000,
+      "audio_s": 3.989,
+      "pcm_bytes": 191488,
+      "rtf_from_ttfa": null,
+      "server_cpu_s": 0.02,
+      "rss_mb": 923.8,
+      "peak_rss_mb": 923.8
+    },
+    {
+      "name": "en_piper_fallback",
+      "engine": "piper_en",
+      "voice": "default",
+      "language": "en",
+      "cache": "miss",
+      "ttfa_ms": 628,
+      "http_total_ms": 632,
+      "wav_bytes": 231980,
+      "sample_rate": 22050,
+      "audio_s": 5.259,
+      "pcm_bytes": 231936,
+      "rtf_from_ttfa": 8.37,
+      "server_cpu_s": 0.87,
+      "rss_mb": 1031.7,
+      "peak_rss_mb": 1031.7
+    },
+    {
+      "name": "bn_stream_2_sentences",
+      "engine": "indic_bn",
+      "sentences": "2",
+      "first_chunk_ms": 59,
+      "total_ms": 175,
+      "pcm_bytes": 170496,
+      "sample_rate": 24000,
+      "audio_s": 3.552
+    }
+  ],
+  "concurrency_4": [
+    {
+      "engine": "indic_bn",
+      "status": 200,
+      "audio_s": 1.803,
+      "total_ms": 106
+    },
+    {
+      "engine": "kokoro_en",
+      "status": 200,
+      "audio_s": 1.344,
+      "total_ms": 1048
+    },
+    {
+      "engine": "indic_bn",
+      "status": 200,
+      "audio_s": 2.112,
+      "total_ms": 242
+    },
+    {
+      "engine": "kokoro_en",
+      "status": 200,
+      "audio_s": 1.6,
+      "total_ms": 1337
+    }
+  ],
+  "cache": {
+    "entries": 10,
+    "bytes": 1552888,
+    "hits": 2,
+    "max_bytes": 209715200
+  },
+  "queue": {
+    "queued": 0,
+    "running": 0,
+    "succeeded": 0,
+    "failed": 0,
+    "cancelled": 0,
+    "timed_out": 0
+  }
+}

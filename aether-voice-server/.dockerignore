@@ -1,0 +1,17 @@
+# Never send secrets or large local files into the Docker build context / Space repo
+.env
+.env.*
+!.env.example
+models/
+data/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.gitignore
+tests/
+samples/
+docs/
+docker-compose.yml

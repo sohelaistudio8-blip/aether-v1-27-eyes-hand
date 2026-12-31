@@ -1,0 +1,3 @@
+# Local only (wrangler dev). Copy to .dev.vars and fill real values. Never commit .dev.vars.
+GEMINI_API_KEY=
+AETHER_BACKEND_TOKEN=

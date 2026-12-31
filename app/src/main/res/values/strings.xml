@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AETHER</string>
+    <string name="accessibility_label">AETHER</string>
+    <string name="accessibility_desc">Lets AETHER read the screen, tap buttons and type text when Yasin asks it to. It does not collect data.</string>
+    <string name="notif_overlay">Floating button is on</string>
+    <string name="notif_edge">AETHER is using the phone</string>
+    <string name="notif_wake">Listening for your voice wake word</string>
+    <string name="reminder_title">Reminder</string>
+    <string name="message_listener_label">Message listener</string>
+</resources>

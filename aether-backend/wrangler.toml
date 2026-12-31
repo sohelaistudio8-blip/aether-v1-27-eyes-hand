@@ -1,0 +1,14 @@
+# Cloudflare Worker config for the AETHER token broker.
+# Secrets are NOT here. Set them with:
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put AETHER_BACKEND_TOKEN
+name = "aether-backend"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+# Non-secret settings only. Change them here and redeploy if needed.
+GEMINI_TOKEN_TTL_SECONDS = "1800"
+GEMINI_SESSION_START_TTL_SECONDS = "60"
+ALLOWED_MODELS = "gemini-3.8-live,gemini-live-1,gemini-2.5-flash-native-audio-preview-12-2025"

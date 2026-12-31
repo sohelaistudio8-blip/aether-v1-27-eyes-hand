@@ -1,0 +1,22 @@
+# Single-service local run: docker compose up --build
+# Set AETHER_VOICE_TOKEN in a .env file next to this file (never commit it).
+services:
+  aether-voice:
+    build:
+      context: .
+      args:
+        WITH_KOKORO: "1"
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      AETHER_MODELS_DIR: /app/models
+      AETHER_DATA_DIR: /app/data
+      PORT: "8000"
+    volumes:
+      - aether-voice-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  aether-voice-data:

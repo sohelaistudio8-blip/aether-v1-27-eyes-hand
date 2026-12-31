@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AETHER</string>
+    <string name="accessibility_label">AETHER</string>
+    <string name="accessibility_desc">ইয়াসিন বললে AETHER স্ক্রিন পড়তে, বাটনে ট্যাপ করতে এবং লেখা টাইপ করতে পারে। এটি কোনো তথ্য সংগ্রহ করে না।</string>
+    <string name="notif_overlay">ফ্লোটিং বাটন চালু আছে</string>
+    <string name="notif_edge">AETHER ফোন ব্যবহার করছে</string>
+    <string name="notif_wake">নাম ধরে ডাকার জন্য শুনছে</string>
+    <string name="reminder_title">রিমাইন্ডার</string>
+    <string name="message_listener_label">বার্তার নোটিশ শোনা</string>
+</resources>
